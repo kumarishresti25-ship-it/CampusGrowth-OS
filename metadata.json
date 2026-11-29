@@ -1,0 +1,6 @@
+{
+  "name": "CampusGrowth OS",
+  "description": "The Growth Command Center for CampusFest — attendee growth analytics, campaign management, execution tracking, and Gemini-powered Growth Analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
